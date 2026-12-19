@@ -6,6 +6,10 @@ Full stack developer at **WinAir** in London, Ontario. I build web platforms, iO
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ce09ec?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/rhythmbhandari)
 [![Email](https://img.shields.io/badge/Email-ce09ec?style=flat-square&logo=gmail&logoColor=white)](mailto:rhybhan@gmail.com)
 
+### Open source
+
+- **[pierlight](https://github.com/rhythmbhandari/pierlight)**: rain, fog, a slowly blinking light and ripples on water for any web page, in one line. WebGL2 with a Canvas2D fallback, no dependencies, and it respects reduced motion. [Docs and demos](https://pierlight.rhyb.dev) · [npm](https://www.npmjs.com/package/pierlight). *TypeScript, WebGL2*
+
 ### Selected work
 
 - **[BIPAD Portal](https://bipadportal.gov.np)**: REST APIs for Nepal's national disaster information system, used by all 753 municipalities. *Django REST, React*
